@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Apple Lite — Static Store Demo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Apple Lite</div>
+      <div class="search-wrap">
+        <input
+          id="search"
+          placeholder="Search products..."
+          aria-label="Search products"
+        />
+      </div>
+      <div class="actions">
+        <button id="cart-btn" class="cart-btn">
+          Cart (<span id="cart-count">0</span>)
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <aside class="filters">
+        <h3>Categories</h3>
+        <ul id="categories">
+          <li data-cat="all" class="active">All</li>
+        </ul>
+      </aside>
+
+      <section class="products">
+        <div id="product-grid" class="grid"></div>
+      </section>
+    </main>
+
+    <!-- Cart drawer -->
+    <div id="cart-drawer" class="cart-drawer hidden">
+      <div class="cart-header">
+        <h3>Shopping Cart</h3>
+        <button id="close-cart">Close</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="totals">Total: <strong id="cart-total">$0.00</strong></div>
+        <div class="cart-actions">
+          <button id="clear-cart" class="btn ghost">Clear</button>
+          <button id="checkout" class="btn primary">Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Checkout modal (simulated) -->
+    <div id="checkout-modal" class="modal hidden">
+      <div class="modal-card">
+        <h3>Checkout (Simulated)</h3>
+        <form id="checkout-form">
+          <label>Name <input name="name" required /></label>
+          <label>Email <input name="email" type="email" required /></label>
+          <label>Address <textarea name="address" required></textarea></label>
+          <div class="modal-actions">
+            <button type="button" id="close-checkout" class="btn ghost">
+              Cancel
+            </button>
+            <button type="submit" class="btn primary">Place Order</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <footer class="foot">
+      This is a frontend-only demo. No real payments or orders are processed.
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SmartWatch — Demo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="center">
+      <div class="watch">
+        <div class="bezel">
+          <div class="screen">
+            <header class="topbar">
+              <div class="status">
+                <span id="battery">100%</span>
+              </div>
+              <div class="dots"></div>
+            </header>
+
+            <section class="main-face">
+              <div class="time-wrap">
+                <div id="time" class="time">00:00</div>
+                <div id="date" class="date">—</div>
+              </div>
+
+              <div class="widgets">
+                <div class="widget" id="heart-widget">
+                  <div class="icon heart" aria-hidden>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        id="heart-path"
+                        fill="currentColor"
+                        d="M12 21s-6.716-4.73-9.2-7.02C0.8 10.8 2.36 5.9 6 4.6 8 3.9 10.5 5.1 12 7c1.5-1.9 4-3.1 6-2.4 3.64 1.3 5.2 6.2 3.2 9.38C18.716 16.27 12 21 12 21z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <div class="meta">
+                    <div class="label">Heart</div>
+                    <div id="bpm" class="value">-- bpm</div>
+                  </div>
+                </div>
+
+                <div class="widget" id="steps-widget">
+                  <div class="icon steps">👣</div>
+                  <div class="meta">
+                    <div class="label">Steps</div>
+                    <div id="steps" class="value">0</div>
+                  </div>
+                </div>
+
+                <div class="widget" id="battery-widget">
+                  <div class="icon batt">🔋</div>
+                  <div class="meta">
+                    <div class="label">Battery</div>
+                    <div id="batt-val" class="value">100%</div>
+                  </div>
+                </div>
+
+                <div class="widget" id="weather-widget">
+                  <div class="icon weather">☀️</div>
+                  <div class="meta">
+                    <div class="label">Weather</div>
+                    <div id="weather" class="value">22°C</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <footer class="controls">
+              <button id="measure" class="btn">Measure</button>
+              <button id="toggle-theme" class="btn alt">Theme</button>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+AI Models in Copilot: Why GPT-5 Is Our Favorite Behind the scenes, GitHub
+Copilot can use several different AI models to generate code suggestions and
+chat responses. Even on the free plan, you have access to impressively powerful
+models including GPT-4.1, GPT-5, GPT-5 mini, Claude, and Gemini. The default
+"Auto" setting intelligently selects the best available model for your task, but
+you can manually switch models in Copilot Chat if you want to experiment or
+optimize for specific needs. For our workshop, we're focusing on GPT-5 (also
+known as ChatGPT-5), which OpenAI introduced in 2025 as their fastest and most
+capable coding model to date. In practice, GPT-5 consistently produces the most
+sophisticated code, excels at debugging complex logic, understands nuanced
+requirements, and generates production-ready frontend code with impressive
+accuracy. It's particularly strong at understanding context across multiple
+files and suggesting architecturally sound solutions. ￼ GPT-5 (ChatGPT-5) The
+most powerful model for complex coding tasks. Best for: generating sophisticated
+algorithms, debugging tricky issues, understanding large codebases, and creating
+well-architected features. This is our default choice for the workshop. GPT-5
+Mini A faster, lighter version of GPT-5 that trades some capability for speed.
+Best for: quick autocompletions, simple refactoring tasks, and when you're
+hitting usage limits on the free tier but still need responsive suggestions.
+Claude & Gemini Alternative AI models from Anthropic and Google. Each has unique
+strengths—Claude excels at following detailed instructions precisely, while
+Gemini is strong at multilingual code. Worth experimenting with for comparison.
+Pro tip: If Copilot's responses feel slow or you're getting rate-limited on the
+free tier, try switching to GPT-5 mini for faster (though slightly less
+sophisticated) results. You can also use GPT-4.1 as a fallback when GPT-5 hits
+usage limits. For our smartwatch app project, stick with GPT-5 to get the best
+possible code quality and architectural decisions. The beauty of having multiple
+models available is that you can choose the right tool for the job. Need
+blazing-fast autocomplete for repetitive code? Use GPT-5 mini. Building a
+complex feature that requires architectural planning? Reach for full GPT-5. The
+free plan gives you remarkable flexibility—take advantage of it! AI Models in
+Copilot: Why GPT-5 Is Our Favorite Behind the scenes, GitHub Copilot can use
+several different AI models to generate code suggestions and chat responses.
+Even on the free plan, you have access to impressively powerful models including
+GPT-4.1, GPT-5, GPT-5 mini, Claude, and Gemini. The default "Auto" setting
+intelligently selects the best available model for your task, but you can
+manually switch models in Copilot Chat if you want to experiment or optimize for
+specific needs. For our workshop, we're focusing on GPT-5 (also known as
+ChatGPT-5), which OpenAI introduced in 2025 as their fastest and most capable
+coding model to date. In practice, GPT-5 consistently produces the most
+sophisticated code, excels at debugging complex logic, understands nuanced
+requirements, and generates production-ready frontend code with impressive
+accuracy. It's particularly strong at understanding context across multiple
+files and suggesting architecturally sound solutions. ￼ GPT-5 (ChatGPT-5) The
+most powerful model for complex coding tasks. Best for: generating sophisticated
+algorithms, debugging tricky issues, understanding large codebases, and creating
+well-architected features. This is our default choice for the workshop. GPT-5
+Mini A faster, lighter version of GPT-5 that trades some capability for speed.
+Best for: quick autocompletions, simple refactoring tasks, and when you're
+hitting usage limits on the free tier but still need responsive suggestions.
+Claude & Gemini Alternative AI models from Anthropic and Google. Each has unique
+strengths—Claude excels at following detailed instructions precisely, while
+Gemini is strong at multilingual code. Worth experimenting with for comparison.
+Pro tip: If Copilot's responses feel slow or you're getting rate-limited on the
+free tier, try switching to GPT-5 mini for faster (though slightly less
+sophisticated) results. You can also use GPT-4.1 as a fallback when GPT-5 hits
+usage limits. For our smartwatch app project, stick with GPT-5 to get the best
+possible code quality and architectural decisions. The beauty of having multiple
+models available is that you can choose the right tool for the job. Need
+blazing-fast autocomplete for repetitive code? Use GPT-5 mini. Building a
+complex feature that requires architectural planning? Reach for full GPT-5. The
+free plan gives you remarkable flexibility—take advantage of it! AI Models in
+Copilot: Why GPT-5 Is Our Favorite Behind the scenes, GitHub Copilot can use
+several different AI models to generate code suggestions and chat responses.
+Even on the free plan, you have access to impressively powerful models including
+GPT-4.1, GPT-5, GPT-5 mini, Claude, and Gemini. The default "Auto" setting
+intelligently selects the best available model for your task, but you can
+manually switch models in Copilot Chat if you want to experiment or optimize for
+specific needs. For our workshop, we're focusing on GPT-5 (also known as
+ChatGPT-5), which OpenAI introduced in 2025 as their fastest and most capable
+coding model to date. In practice, GPT-5 consistently produces the most
+sophisticated code, excels at debugging complex logic, understands nuanced
+requirements, and generates production-ready frontend code with impressive
+accuracy. It's particularly strong at understanding context across multiple
+files and suggesting architecturally sound solutions. ￼ GPT-5 (ChatGPT-5) The
+most powerful model for complex coding tasks. Best for: generating sophisticated
+algorithms, debugging tricky issues, understanding large codebases, and creating
+well-architected features. This is our default choice for the workshop. GPT-5
+Mini A faster, lighter version of GPT-5 that trades some capability for speed.
+Best for: quick autocompletions, simple refactoring tasks, and when you're
+hitting usage limits on the free tier but still need responsive suggestions.
+Claude & Gemini Alternative AI models from Anthropic and Google. Each has unique
+strengths—Claude excels at following detailed instructions precisely, while
+Gemini is strong at multilingual code. Worth experimenting with for comparison.
+Pro tip: If Copilot's responses feel slow or you're getting rate-limited on the
+free tier, try switching to GPT-5 mini for faster (though slightly less
+sophisticated) results. You can also use GPT-4.1 as a fallback when GPT-5 hits
+usage limits. For our smartwatch app project, stick with GPT-5 to get the best
+possible code quality and architectural decisions. The beauty of having multiple
+models available is that you can choose the right tool for the job. Need
+blazing-fast autocomplete for repetitive code? Use GPT-5 mini. Building a
+complex feature that requires architectural planning? Reach for full GPT-5. The
+free plan gives you remarkable flexibility—take advantage of it!

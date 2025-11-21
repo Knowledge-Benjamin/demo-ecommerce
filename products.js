@@ -1,0 +1,51 @@
+// Product data (sourced from Apple product pages for demo purposes)
+window.PRODUCTS = [
+  {
+    id: "iphone-17",
+    name: "iPhone 17",
+    price: 799,
+    desc: "Even more delightful. Durable design and great performance.",
+    img: "https://via.placeholder.com/600x420?text=iPhone+17",
+    category: "Phone",
+  },
+  {
+    id: "iphone-air",
+    name: "iPhone Air",
+    price: 999,
+    desc: "The thinnest iPhone ever with pro power inside.",
+    img: "https://via.placeholder.com/600x420?text=iPhone+Air",
+    category: "Phone",
+  },
+  {
+    id: "macbook-air-13",
+    name: 'MacBook Air 13" (M4)',
+    price: 999,
+    desc: "Remarkably light with M4 chip and long battery life.",
+    img: "https://via.placeholder.com/600x420?text=MacBook+Air+13",
+    category: "Laptop",
+  },
+  {
+    id: "macbook-pro-14",
+    name: 'MacBook Pro 14" (M5)',
+    price: 1599,
+    desc: "Pro performance for creative workflows.",
+    img: "https://via.placeholder.com/600x420?text=MacBook+Pro+14",
+    category: "Laptop",
+  },
+  {
+    id: "airpods-pro-3",
+    name: "AirPods Pro 3",
+    price: 249,
+    desc: "Active Noise Cancellation and spatial audio.",
+    img: "https://via.placeholder.com/600x420?text=AirPods+Pro+3",
+    category: "Audio",
+  },
+  {
+    id: "apple-watch-11",
+    name: "Apple Watch Series 11",
+    price: 399,
+    desc: "Health, fitness and safety features on your wrist.",
+    img: "https://via.placeholder.com/600x420?text=Apple+Watch+11",
+    category: "Wearable",
+  },
+];
